@@ -1,0 +1,136 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #fff0f5;
+    color: #444;
+}
+
+header {
+    background: #e879a5;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+header h1 {
+    font-size: 32px;
+}
+
+header p {
+    margin-top: 8px;
+}
+
+main {
+    width: 90%;
+    max-width: 750px;
+    margin: 25px auto;
+}
+
+.welcome {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.welcome p {
+    margin-top: 8px;
+}
+
+.form-box, .skills-section {
+    background: white;
+    padding: 22px;
+    border-radius: 12px;
+    margin-bottom: 20px;
+    box-shadow: 0 3px 10px #e8c5d2;
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border: 1px solid #e8a5c0;
+    border-radius: 7px;
+}
+
+button {
+    background: #e879a5;
+    color: white;
+    border: none;
+    padding: 11px 18px;
+    border-radius: 7px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #d65389;
+}
+
+.stats {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.stat-card {
+    flex: 1;
+    background: white;
+    text-align: center;
+    padding: 20px;
+    border-radius: 12px;
+}
+
+.stat-card h3 {
+    color: #d65389;
+    font-size: 28px;
+}
+
+.skill-card {
+    background: #fff5f8;
+    padding: 15px;
+    margin-top: 12px;
+    border-radius: 10px;
+}
+
+.skill-card h3 {
+    color: #c7477d;
+}
+
+.skill-card p {
+    margin: 8px 0;
+}
+
+.progress {
+    width: 100%;
+    height: 10px;
+    background: #f3d6e2;
+    border-radius: 10px;
+    margin: 10px 0;
+}
+
+.progress-bar {
+    height: 10px;
+    background: #e879a5;
+    border-radius: 10px;
+}
+
+.actions {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+    margin-top: 10px;
+}
+
+.delete-btn {
+    background: #777;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    color: #a34e75;
+}

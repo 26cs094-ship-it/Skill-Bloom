@@ -1,0 +1,59 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SkillBloom - Skill Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>🌸 SkillBloom</h1>
+        <p>Learn • Track • Grow</p>
+    </header>
+
+    <main>
+        <section class="welcome">
+            <h2>Your Learning Journey</h2>
+            <p>Every small step makes you better!</p>
+        </section>
+
+        <section class="form-box">
+            <h2>Add a New Skill</h2>
+
+            <input type="text" id="skillName"
+                placeholder="Enter skill name">
+
+            <input type="text" id="skillGoal"
+                placeholder="Enter your learning goal">
+
+            <button onclick="addSkill()">Add Skill +</button>
+        </section>
+
+        <section class="stats">
+            <div class="stat-card">
+                <h3 id="totalSkills">0</h3>
+                <p>Total Skills</p>
+            </div>
+
+            <div class="stat-card">
+                <h3 id="completedSkills">0</h3>
+                <p>Completed</p>
+            </div>
+        </section>
+
+        <section class="skills-section">
+            <h2>My Skills</h2>
+            <div id="skillList"></div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Made with 💗 by Manogna</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
